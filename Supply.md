@@ -1,0 +1,1 @@
+Supply, a staple and classic Enemy Territory map that is played regularly in both 3v3 and 6v6 formats. Map consists of roughly 4 stages. Take a look below at the typical positions with their respective description for all 4 stages.
