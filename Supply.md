@@ -17,3 +17,9 @@ Supply, a staple and classic Enemy Territory map that is played regularly in bot
 
 ### Medic open doors
 ![](https://cdn.discordapp.com/attachments/546229306477510668/928765884124774420/shot0021.png)
+
+## STAGE 2
+
+## STAGE 3
+
+## STAGE 4
